@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jialin Mao — Networking &amp; Distributed Computing</title>
+  <meta name="description" content="Personal portfolio of Jialin Mao, undergraduate at Xi'an Jiaotong-Liverpool University: socket programming, MapReduce, Apache Spark and applied machine learning." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/css/style.css" as="style" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark">JM</span>
+        <span class="brand-text">Jialin&nbsp;Mao</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu"
+              aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme"
+                  title="Switch colour theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ---------------------------------------------------------------- hero -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Xi'an Jiaotong-Liverpool University</p>
+          <h1>
+            Hi, I'm <span class="gradient-text">Jialin Mao</span>.<br />
+            I build systems that move data&nbsp;fast&nbsp;and&nbsp;reliably.
+          </h1>
+          <p class="lede" id="typed" aria-live="polite"></p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="hero-stats" aria-label="Quick facts">
+            <li><strong>5</strong><span>systems projects</span></li>
+            <li><strong>2</strong><span>distributed frameworks</span></li>
+            <li><strong>1</strong><span>video-streaming stack</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-card" aria-label="Terminal illustration">
+          <div class="terminal">
+            <div class="terminal-bar"><span></span><span></span><span></span>
+              <em>csi205tc ~ session</em>
+            </div>
+            <pre class="terminal-body"><code><span class="c-prompt">$</span> python src/tcp_server.py --port 9001
+<span class="c-ok">[tcp-server]</span> listening on 127.0.0.1:9001
+<span class="c-dim">[tcp-server]</span> video=stream_clip.mp4 640x360@30fps
+<span class="c-prompt">$</span> python src/tcp_client.py --port 9001
+{
+  "frames_received": 900,
+  "frame_loss_pct": 0.0,
+  "latency_ms_p95": 2.056,
+  "throughput_mbps": 15.999
+}
+<span class="c-ok">✓ stream delivered without loss</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------------- about -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-label">01 — About</p>
+        <h2 class="section-title">Networks, data and the space between them</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am an undergraduate at <strong>Xi'an Jiaotong-Liverpool University</strong>,
+              studying in the Academy of Artificial Intelligence and Advanced Technology.
+              My interests sit where computer networks meet data engineering: transport
+              protocols, distributed execution engines, and the machine-learning workloads
+              that run on top of them.
+            </p>
+            <p>
+              In <em>CSI205TC Networking and Distributed Computing</em> I built a TCP/UDP
+              video-streaming stack from raw sockets, analysed the captures in Wireshark,
+              wrote a MapReduce engine from scratch, and ran the same word-count workload on
+              Hadoop and Spark before training a Spark MLlib classifier end to end.
+            </p>
+            <p>
+              I like measurements more than slogans: every claim on this page is backed by a
+              benchmark I ran, a packet capture I read, or a metric I computed.
+            </p>
+          </div>
+          <aside class="fact-card reveal" aria-label="Profile summary">
+            <h3>Profile</h3>
+            <dl>
+              <div><dt>Based in</dt><dd>Taicang, Jiangsu</dd></div>
+              <div><dt>Focus</dt><dd>Networking · Distributed systems</dd></div>
+              <div><dt>Languages</dt><dd>Python · Java · SQL</dd></div>
+              <div><dt>Currently</dt><dd>Learning Apache Spark internals</dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:Jialin.Mao24@xjtlu.edu.cn">Jialin.Mao24@xjtlu.edu.cn</a></dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------- education -->
+    <section class="section alt" id="education">
+      <div class="container">
+        <p class="section-label">02 — Education</p>
+        <h2 class="section-title">Where I learn</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="timeline-year">2024 — present</span>
+            <h3>BSc, Xi'an Jiaotong-Liverpool University</h3>
+            <p>Academy of Artificial Intelligence and Advanced Technology, Taicang campus.
+               Core modules in programming, computer networks, distributed computing and
+               machine learning.</p>
+          </li>
+          <li class="reveal">
+            <span class="timeline-year">2026</span>
+            <h3>CSI205TC — Networking and Distributed Computing</h3>
+            <p>Socket programming, protocol analysis with Wireshark, MapReduce on Hadoop,
+               in-memory processing with Spark, and Spark MLlib pipelines.</p>
+          </li>
+          <li class="reveal">
+            <span class="timeline-year">Ongoing</span>
+            <h3>Self-directed study</h3>
+            <p>Reading the Spark source for the shuffle manager, practising Linux networking
+               tools, and writing small benchmarks to understand performance trade-offs.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------ projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-label">03 — Projects</p>
+        <h2 class="section-title">Selected work</h2>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-icon" aria-hidden="true">📡</div>
+            <h3>Socket video streaming: TCP vs UDP</h3>
+            <p>A Python streaming stack with a 32-byte application header, JPEG frame
+               chunking and CRC-32 validation. Measured frame-level loss, one-way delay and
+               throughput, then explained the results from the packet captures.</p>
+            <ul class="tags"><li>Python</li><li>sockets</li><li>Wireshark</li></ul>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon" aria-hidden="true">🧩</div>
+            <h3>MapReduce engine from scratch</h3>
+            <p>A split → map → combine → shuffle → reduce runtime built only on the Python
+               standard library, with per-partition spill files, a heap merge in the reducer
+               and a test suite that checks the output against a single-process baseline.</p>
+            <ul class="tags"><li>Python</li><li>multiprocessing</li><li>testing</li></ul>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon" aria-hidden="true">⚡</div>
+            <h3>Hadoop vs Spark word count</h3>
+            <p>The same 6.5-million-token corpus processed by a Java MapReduce job and by
+               two Spark implementations. The report compares scaling, shuffle behaviour and
+               the cost of Python user-defined functions.</p>
+            <ul class="tags"><li>Hadoop</li><li>Spark</li><li>Java</li></ul>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon" aria-hidden="true">🤖</div>
+            <h3>Income prediction with Spark MLlib</h3>
+            <p>An end-to-end pipeline on the UCI Adult dataset: indexers and one-hot
+               encoders inside a <code>Pipeline</code>, cross-validated logistic regression,
+               random forest and gradient boosting, evaluated with ROC-AUC, PR-AUC and F1.</p>
+            <ul class="tags"><li>MLlib</li><li>scikit-learn</li><li>matplotlib</li></ul>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon" aria-hidden="true">🌐</div>
+            <h3>This website</h3>
+            <p>A hand-written, dependency-free static site: CSS custom properties for the
+               theme, <code>IntersectionObserver</code> for scroll reveals, and a layout that
+               works from 320 px phones to 4K monitors.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon" aria-hidden="true">🔍</div>
+            <h3>Network forensics of a page load</h3>
+            <p>Traced a real GitHub Pages request from DNS query to the last TLS record:
+               <code>nslookup</code>, <code>ping</code>, <code>tracert</code> and a Wireshark
+               capture of the handshake, explaining what each protocol layer contributes.</p>
+            <ul class="tags"><li>DNS</li><li>TLS</li><li>HTTP/2</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------- skills -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <p class="section-label">04 — Skills</p>
+        <h2 class="section-title">What I work with</h2>
+        <div class="skills-grid">
+          <div class="skill reveal"><div class="skill-head"><span>Python</span><span>90%</span></div><div class="bar"><i style="--w:90%"></i></div></div>
+          <div class="skill reveal"><div class="skill-head"><span>Java</span><span>75%</span></div><div class="bar"><i style="--w:75%"></i></div></div>
+          <div class="skill reveal"><div class="skill-head"><span>Apache Spark</span><span>80%</span></div><div class="bar"><i style="--w:80%"></i></div></div>
+          <div class="skill reveal"><div class="skill-head"><span>Hadoop MapReduce</span><span>70%</span></div><div class="bar"><i style="--w:70%"></i></div></div>
+          <div class="skill reveal"><div class="skill-head"><span>TCP/IP &amp; Wireshark</span><span>85%</span></div><div class="bar"><i style="--w:85%"></i></div></div>
+          <div class="skill reveal"><div class="skill-head"><span>Machine learning</span><span>75%</span></div><div class="bar"><i style="--w:75%"></i></div></div>
+          <div class="skill reveal"><div class="skill-head"><span>SQL &amp; data modelling</span><span>70%</span></div><div class="bar"><i style="--w:70%"></i></div></div>
+          <div class="skill reveal"><div class="skill-head"><span>Linux &amp; shell</span><span>65%</span></div><div class="bar"><i style="--w:65%"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- contact -->
+    <section class="section" id="contact">
+      <div class="container contact-card reveal">
+        <p class="section-label">05 — Contact</p>
+        <h2 class="section-title">Let's talk about networks, data or anything in between</h2>
+        <p class="contact-copy">The fastest way to reach me is email. I am also on GitHub,
+           where the source of every project above lives.</p>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:Jialin.Mao24@xjtlu.edu.cn">Email me</a>
+          <a class="button ghost" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Jialin Mao · Built with plain HTML, CSS and JavaScript.</p>
+      <p class="footer-meta">Deployed on GitHub Pages · <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
